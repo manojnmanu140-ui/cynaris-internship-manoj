@@ -1,0 +1,8 @@
+transaction_id,customer_name,city,product,category,quantity,unit_price,sales_date,payment_method,discount
+1,Manoj,Bangalore,Laptop,Electronics,1,55000.00,2026-01-05,UPI,1000.00
+3,Priya,Bangalore,Chair,Furniture,1,4500.00,2026-01-10,Card,200.00
+4,Sneha,Chennai,Keyboard,Electronics,1,1500.00,2026-01-12,UPI,NULL
+6,Kiran,Bangalore,Phone,Electronics,1,25000.00,2026-01-18,UPI,1000.00
+8,Anil,Chennai,Laptop,Electronics,1,60000.00,2026-01-22,Card,2000.00
+10,Vijay,Bangalore,Pen,Stationery,10,20.00,2026-01-27,Cash,NULL
+11,Meena,Chennai,Phone,Electronics,2,22000.00,2026-02-01,Card,1500.00
